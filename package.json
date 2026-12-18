@@ -1,0 +1,58 @@
+{
+  "name": "dsh-account-balance",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shows the topped-up DeepSeek account balance beside the signed-in user's name in the desktop sidebar.",
+  "license": "MIT",
+  "author": "Saxon0710",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "account-balance"
+  ],
+  "homepage": "https://github.com/Saxon0710/dsh-account-balance#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Saxon0710/dsh-account-balance.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Saxon0710/dsh-account-balance/issues"
+  },
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings-general",
+        "@deepseek-ai/dsh-client-ui-settings-account"
+      ]
+    }
+  }
+}

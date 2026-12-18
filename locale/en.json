@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sidebar account balance",
+    "description": "Shows your topped-up DeepSeek account balance beside your name in the expanded sidebar. Refreshes on startup, when the window regains focus, every 60 seconds, and after account refreshes. Collapsed sidebars keep the avatar only; signed-out state uses the stock account menu. While signed in, this plugin replaces the stock sidebar account launcher and keeps its settings, feedback, and sign-out menu actions."
+  }
+}
